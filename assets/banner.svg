@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="title desc">
+  <title id="title">Fernando Rodrigues Jr. — Cloud &amp; Platform Engineer</title>
+  <desc id="desc">A dark navy engineering-themed banner with a subtle infrastructure topology.</desc>
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#26354a" stroke-width="0.7"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0d1117"/><stop offset="1" stop-color="#142236"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="220" rx="12" fill="url(#bg)"/>
+  <rect width="1000" height="220" rx="12" fill="url(#grid)" opacity=".55"/>
+  <g stroke="#426182" stroke-width="1.5" fill="none">
+    <path d="M710 110H748V62H820M748 110V158H820M862 62H900V110H938M862 158H900V110"/>
+    <rect x="674" y="92" width="36" height="36" rx="5" fill="#16283d" stroke="#58a6ff"/>
+    <rect x="820" y="44" width="42" height="36" rx="5" fill="#16283d"/>
+    <rect x="820" y="140" width="42" height="36" rx="5" fill="#16283d"/>
+    <rect x="938" y="92" width="32" height="36" rx="5" fill="#16283d" stroke="#58a6ff"/>
+    <path d="M685 103h14v14h-14zM831 55h20M831 61h20M831 67h20M831 151h20M831 157h20M831 163h20M946 110h16"/>
+    <circle cx="748" cy="110" r="4" fill="#58a6ff" stroke="none"/>
+    <circle cx="900" cy="110" r="4" fill="#58a6ff" stroke="none"/>
+  </g>
+  <rect x="42" y="51" width="4" height="118" rx="2" fill="#58a6ff"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="64" y="87" font-size="37" font-weight="700" fill="#f0f6fc">Fernando Rodrigues Jr.</text>
+    <text x="65" y="123" font-size="23" font-weight="500" fill="#9bcaff">Cloud &amp; Platform Engineer</text>
+    <text x="65" y="155" font-size="16" fill="#b0bdcc">Infrastructure · Automation · Reliability</text>
+  </g>
+</svg>
