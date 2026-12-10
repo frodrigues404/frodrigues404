@@ -5,10 +5,10 @@ I build cloud-native platforms, scalable infrastructure and automation solutions
 ## Certifications
 
 <p align="center">
-  <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-solutions-architect-associate"><img src="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="135" alt="AWS Certified Solutions Architect – Associate" title="AWS Certified Solutions Architect – Associate" /></a>
-  <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-developer-associate"><img src="https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png" width="135" alt="AWS Certified Developer – Associate" title="AWS Certified Developer – Associate" /></a>
+  <a href="https://www.credly.com/badges/f27b755c-9f68-4abf-be1d-2800cd65c72e/public_url"><img src="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="135" alt="AWS Certified Solutions Architect – Associate" title="AWS Certified Solutions Architect – Associate" /></a>
+  <a href="https://www.credly.com/badges/390704eb-2b36-4f47-ac58-9172f32254ce/public_url"><img src="https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png" width="135" alt="AWS Certified Developer – Associate" title="AWS Certified Developer – Associate" /></a>
   <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-cloud-practitioner"><img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="135" alt="AWS Certified Cloud Practitioner" title="AWS Certified Cloud Practitioner" /></a>
-  <a href="https://www.credly.com/org/the-linux-foundation/badge/cka-certified-kubernetes-administrator"><img src="https://images.credly.com/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" width="135" alt="Certified Kubernetes Administrator (CKA)" title="Certified Kubernetes Administrator (CKA)" /></a>
+  <a href="https://www.credly.com/badges/4b72cfe0-d093-4d95-8654-a9587edb3a10/public_url"><img src="https://images.credly.com/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" width="135" alt="Certified Kubernetes Administrator (CKA)" title="Certified Kubernetes Administrator (CKA)" /></a>
 </p>
 
 ## Technical expertise
